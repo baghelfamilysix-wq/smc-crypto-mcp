@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: smc-crypto-mcp
+    runtime: python
+    plan: free
+    buildCommand: pip install .
+    startCommand: python server.py
